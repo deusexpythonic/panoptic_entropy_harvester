@@ -9,6 +9,7 @@ publish = false
 
 [dependencies]
 sha3 = { version = "0.9", default-features = false }
+panoptic_abi = { path = "../panoptic_abi" }
 
 [profile.release]
 opt-level = 3
